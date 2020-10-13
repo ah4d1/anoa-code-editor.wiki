@@ -4,5 +4,5 @@ v.1.0.0.0 : (Released 13th Oct 2020)
 - Added : Editor.
 - Added : Status Bar.
 
-v.1.0.0.1 : (Released 13th Oct 2020)
+v.1.0.0.1 : (In Progress)
 -  Minor updates.
